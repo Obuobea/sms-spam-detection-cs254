@@ -20,4 +20,11 @@ python 01_data_prep.py
 python 02_local_messages.py
 python 03_train_evaluate.py
 python 04_app.py              # Flask demo at http://127.0.0.1:5000
-python measurable_latency.py
+python measurable_latency
+
+
+
+
+## Links
+- **Demo video (YouTube, unlisted):** https://youtu.be/ZNulW9xsm3c
+- **Project code & portfolio:** https://github.com/Obuobea/sms-spam-detection-cs254

@@ -9,7 +9,7 @@
 - File: Team##_CS254_FinalReport.pdf (to be added here once completed by Vanessa Tetteh)
 
 ## Demo Video
-- YouTube link (Unlisted): [paste link here after upload]
+- YouTube link (Unlisted):https://youtu.be/ZNulW9xsm3c
 
 ## Results Summary
 - See `results/metrics.csv` and `results/*.png` in the repository root.
